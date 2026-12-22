@@ -8,6 +8,7 @@ const navItems = [
   { href: '/kontak', label: 'Kontak' },
   { href: '/jurnal', label: 'Jurnal' },
   { href: '/event', label: 'Event' },
+  { href: '/main', label: 'Main Sambil Menunggu' },
 ]
 
 export default function Footer() {
