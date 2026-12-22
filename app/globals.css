@@ -811,3 +811,42 @@ a.navbar-logo { color: var(--putih); }
       .daftar-dua, .daftar-pilihan { grid-template-columns: 1fr; }
       .daftar-head, .daftar-form { padding-left: 22px; padding-right: 22px; }
     }
+
+    /* ── GAME SAYAP KALTENG ── */
+    .gs { position: relative; height: calc(100vh - 64px); height: calc(100svh - 64px); min-height: 440px; background: #122c2e; overflow: hidden; color: var(--putih); }
+    .gs-kanvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; outline: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+    .gs-kanvas.aktif { touch-action: none; cursor: pointer; }
+    .gs-hud { position: absolute; top: 34px; left: 24px; right: 24px; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; pointer-events: none; text-shadow: 0 1px 6px rgba(0,0,0,.65); }
+    .gs-daerah strong { display: block; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(24px, 4vw, 36px); line-height: 1.1; }
+    .gs-daerah span { font-size: 14px; }
+    .gs-daerah { animation: gs-masuk .45s ease-out; }
+    @keyframes gs-masuk { from { opacity: 0; transform: translateY(8px); } }
+    .gs-angka { text-align: right; }
+    .gs-skor { display: block; font-size: clamp(24px, 4vw, 34px); font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; color: var(--kuning); }
+    .gs-nyawa { display: inline-flex; gap: 6px; margin-top: 8px; }
+    .gs-nyawa i { width: 20px; height: 18px; background: url('/logo-lii-icon.png') 0 0 / 20px auto no-repeat; }
+    .gs-nyawa i.habis { filter: grayscale(1) brightness(.6); opacity: .6; }
+    .gs-rute { position: absolute; top: 14px; left: 24px; right: 24px; display: flex; gap: 4px; pointer-events: none; }
+    .gs-rute i { flex: 1; height: 5px; background: rgba(255,255,255,.28); }
+    .gs-rute i.lewat { background: var(--kuning); }
+    .gs-tombol { position: absolute; bottom: 14px; right: 18px; display: flex; gap: 8px; z-index: 2; }
+    .gs-tombol button { font: inherit; font-size: 13px; font-weight: 600; min-height: 44px; padding: 0 14px; color: var(--putih); background: rgba(17,17,17,.72); border: 1px solid rgba(255,255,255,.3); cursor: pointer; }
+    .gs-panel { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(460px, calc(100% - 32px)); background: rgba(17,17,17,.93); padding: 32px; text-align: center; }
+    .gs-panel h1, .gs-panel h2 { font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(34px, 6vw, 48px); line-height: 1.08; margin-bottom: 14px; text-wrap: balance; }
+    .gs-panel p { font-size: 15px; line-height: 1.6; color: #DDDDDD; margin-bottom: 16px; }
+    .gs-panel p b { color: var(--kuning); }
+    .gs-panel button { font-family: inherit; }
+    .gs-panel .gs-hasil b { font-size: 40px; font-weight: 800; line-height: 1; }
+    .gs-panel .gs-kecil { font-size: 13px; margin: 14px 0 0; }
+    .gs-aksi { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .gs-garis { font-size: 14px; font-weight: 700; padding: 13px 24px; color: var(--putih); background: transparent; border: 1.5px solid #888; cursor: pointer; }
+    .gs-garis:hover { border-color: var(--putih); }
+    .gs-tautan { display: inline-block; margin-top: 18px; font-size: 14px; color: var(--kuning); }
+    .gs button:focus-visible, .gs a:focus-visible { outline: 3px solid var(--putih); outline-offset: 2px; }
+    .main-ajakan { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; background: var(--hitam); color: var(--putih); padding: 28px 32px; margin-top: 48px; }
+    .main-ajakan h2 { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+    .main-ajakan p { font-size: 15px; color: #CCCCCC; }
+    .daftar-main { margin-top: 18px; }
+    .daftar-main a { color: var(--hitam); font-weight: 600; }
+    @media (max-width: 560px) { .gs-panel { padding: 24px 20px; } .gs-hud, .gs-rute { left: 16px; right: 16px; } }
+    @media (prefers-reduced-motion: reduce) { .gs-daerah { animation: none; } }

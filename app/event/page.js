@@ -72,6 +72,13 @@ export default async function EventPage() {
         {semua.length === 0 && (
           <p className="body-text" style={{ color: 'var(--abu)' }}>Belum ada event.</p>
         )}
+        <div className="main-ajakan">
+          <div>
+            <h2>Menunggu acara dimulai?</h2>
+            <p>Main Sayap Kalteng dan keliling 14 daerah di Kalimantan Tengah.</p>
+          </div>
+          <Link href="/main" className="btn-primary">Main sekarang</Link>
+        </div>
       </section>
 
       <Footer />

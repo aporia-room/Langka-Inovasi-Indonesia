@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import Footer from '@/components/Footer'
 
 const EMAIL = 'langkahinovasiindonesia2030@gmail.com'
@@ -94,6 +95,9 @@ export default function DaftarPage() {
               <button type="button" className="btn-primary" onClick={() => setStatus('idle')}>
                 Isi formulir lagi
               </button>
+              <p className="daftar-main">
+                Sambil menunggu kabar, <Link href="/main">main Sayap Kalteng</Link>.
+              </p>
             </div>
           ) : (
             <form className="daftar-form" onSubmit={kirim}>
