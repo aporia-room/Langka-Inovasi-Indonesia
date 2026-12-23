@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { PortableText } from 'next-sanity'
 import Footer from '@/components/Footer'
 import ArtikelCard from '@/components/ArtikelCard'
+import GaleriSlide from '@/components/GaleriSlide'
 import { getArtikelBySlug, getArtikelTerkait, getSemuaSlugArtikel } from '@/lib/sanity'
 import { formatTanggal } from '@/lib/format'
 
@@ -54,6 +55,8 @@ const komponenIsi = {
           {value.caption && <figcaption>{value.caption}</figcaption>}
         </figure>
       ) : null,
+    slide: ({ value }) =>
+      value?.slides?.length ? <GaleriSlide slides={value.slides} caption={value.caption} /> : null,
   },
   marks: {
     link: ({ value, children }) => {
