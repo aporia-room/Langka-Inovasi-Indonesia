@@ -601,6 +601,14 @@
     .artikel-figure { margin: 2em 0; }
     .artikel-figure img { width: 100%; height: auto; display: block; }
     .artikel-figure figcaption { font-size: 13px; color: var(--abu); margin-top: 8px; text-align: center; }
+    .galeri-slide { max-width: 560px; margin-left: auto; margin-right: auto; }
+    .galeri-slide-rel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; background: #EEEEEE; }
+    .galeri-slide-rel::-webkit-scrollbar { display: none; }
+    .galeri-slide-rel img { flex: 0 0 100%; width: 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+    .galeri-slide-rel:focus-visible, .galeri-slide-kendali button:focus-visible { outline: 3px solid var(--kuning); outline-offset: 2px; }
+    .galeri-slide-kendali { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; font-size: 14px; font-variant-numeric: tabular-nums; }
+    .galeri-slide-kendali button { font: inherit; font-weight: 700; min-height: 44px; padding: 0 16px; background: var(--hitam); color: var(--putih); border: 0; cursor: pointer; }
+    .galeri-slide-kendali button:disabled { background: #E5E5E5; color: #767676; cursor: default; }
     .artikel-sumber { display: inline-block; margin-top: 40px; }
     .artikel-footer { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); }
     .artikel-terkait { border-top: 1px solid var(--border); }
