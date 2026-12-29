@@ -43,7 +43,7 @@ export default async function Tentang() {
             >
               Unduh Profil Organisasi (PDF) ↓
             </a>
-            <span className="unduh-profil-info">Organizational Profile · 11 halaman · 13 MB</span>
+            <span className="unduh-profil-info">Organizational Profile · 11 halaman · 12 MB</span>
           </div>
         </div>
       </section>
