@@ -80,6 +80,14 @@ export default async function Home() {
         </div>
       </section>
 
+      <Link href="/rekap-2026" className="rekap-ajakan">
+        <div className="rekap-ajakan-isi">
+          <b>2026</b>
+          <span><strong>Setahun melangkah</strong><small>Rekap perjalanan LII dalam video, foto, dan angka</small></span>
+          <u>Lihat rekapnya</u>
+        </div>
+      </Link>
+
       <section className="home-focus">
         <div className="section">
           <div className="label">Fokus Utama</div>
