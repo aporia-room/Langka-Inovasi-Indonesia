@@ -8,6 +8,7 @@ const navItems = [
   { href: '/kontak', label: 'Kontak' },
   { href: '/jurnal', label: 'Jurnal' },
   { href: '/event', label: 'Event' },
+  { href: '/rekap-2026', label: 'Rekap 2026' },
   { href: '/main', label: 'Main Sambil Menunggu' },
 ]
 
