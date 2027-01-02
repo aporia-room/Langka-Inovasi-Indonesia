@@ -882,7 +882,7 @@ a.navbar-logo { color: var(--putih); }
     .gelap .rk-waktu { background: var(--kuning); color: var(--hitam); }
     .rk-angka { display: block; font-weight: 800; font-size: clamp(170px, 24vw, 360px); line-height: .86; letter-spacing: -.05em; margin-left: -.03em; font-variant-numeric: tabular-nums; }
     .rk-angka.panjang { font-size: clamp(130px, 19vw, 290px); }
-    .rk-angka.kata { font-size: clamp(84px, 11.5vw, 176px); line-height: 1; letter-spacing: -.045em; }
+    .rk-angka.kata { font-size: clamp(64px, 8vw, 136px); line-height: 1; letter-spacing: -.045em; }
     .gelap .rk-angka { color: var(--kuning); }
     .rk-judul { display: block; font-weight: 800; font-size: clamp(26px, 2.9vw, 42px); line-height: 1.15; letter-spacing: -.02em; margin-top: 24px; text-wrap: balance; }
     .rk-isi { font-size: 18px; line-height: 1.6; margin-top: 14px; max-width: 30em; }
@@ -928,7 +928,7 @@ a.navbar-logo { color: var(--putih); }
       .rk-foto.dua { grid-template-rows: none; grid-template-columns: 3fr 2fr; }
       .rk-foto.dua img { aspect-ratio: auto; height: 62vw; }
       .rk-teks { padding: 32px 24px 88px; }
-      .rk-angka { font-size: 50vw; } .rk-angka.panjang { font-size: 43vw; } .rk-angka.kata { font-size: 24vw; }
+      .rk-angka { font-size: 50vw; } .rk-angka.panjang { font-size: 43vw; } .rk-angka.kata { font-size: 18.5vw; }
       .rk-ringkas { padding: 80px 24px; } .rk-ringkas dl { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
       .rk-akhir-isi { padding: 80px 24px 48px; }
       .rekap-ajakan { padding: 0 24px; } .rekap-ajakan-isi { flex-wrap: wrap; gap: 8px 20px; padding: 24px 0; } .rekap-ajakan u { margin-left: 0; width: 100%; }
